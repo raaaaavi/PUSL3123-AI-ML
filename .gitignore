@@ -1,0 +1,27 @@
+# Datasets (download locally, never commit)
+data/
+
+# Model weights / checkpoints (large) – share via OneDrive if needed
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Videos
+*.mp4
+*.mov
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
