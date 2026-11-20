@@ -7,10 +7,10 @@ Deadline: 7 Dec 2026, 16:00
 
 | Name | Student ID | Exercise |
 |---|---|---|
-|Poththage Fernando |10965499 | Ex1 - MLP |
-|Yommeregna Silva |10965616 | Ex2 - CNN |
-|Hewa Vithanayaka |10965631 | Ex3 - Regularisation |
-|Tharushi Diyana |10965646 | Ex4 - Width & depth |
+|Poththage Fernando |10965499 |
+|Yommeregna Silva |10965616 | 
+|Hewa Vithanayaka |10965631 |
+|Tharushi Diyana |10965646 | 
 
 ## Folders
 
