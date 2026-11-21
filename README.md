@@ -1,46 +1,143 @@
-# PUSL3123 AI & ML – Assignment 1 (Set Exercises)
+# PUSL3123 AI & Machine Learning – Assignment 1: Set Exercises
 
-CIFAR-10 image classification: MLP, CNN, regularisation, and model width/depth.
-Deadline: 7 Dec 2026, 16:00
+**Investigating how architecture, regularisation, data augmentation and model complexity affect image classification on CIFAR-10.**
+
+---
 
 ## Group members
 
-| Name | Student ID | Exercise |
-|---|---|---|
-| | | Ex1 - MLP |
-| | | Ex2 - CNN |
-| | | Ex3 - Regularisation |
-| | | Ex4 - Width & depth |
+| Name | Student ID |
+|---|---|
+| Poththage Fernando | 10965499 |
+| Yommeregna Silva | 10965616 |
+| Hewa Vithanayaka | 10965631 |
+| Tharushi Diyana | 10965646 |
 
-## Folders
+---
 
-- `notebooks/` - one notebook per exercise: Ex1_MLP.ipynb, Ex2_CNN.ipynb, Ex3_Regularisation.ipynb, Ex4_Width_Depth.ipynb
-- `results/` - csv files with results from each run
-- `figures/` - graphs for the report
-- `docs/` - settings we agreed on, who did what, AI use
+## Repository structure
+
+```
+PUSL3123-assignment1/
+├── Ex1_MLP/
+│   ├── Ex1_MLP.ipynb
+│   ├── results/            # CSV logs of every training run
+│   └── figures/            # Loss and accuracy plots
+├── Ex2_CNN/
+│   ├── Ex2_CNN.ipynb
+│   ├── results/
+│   └── figures/
+├── Ex3_Regularisation/
+│   ├── Ex3_Regularisation.ipynb
+│   ├── results/
+│   └── figures/
+├── Ex4_Width_Depth/
+│   ├── Ex4_Width_Depth.ipynb
+│   ├── results/
+│   └── figures/
+├── docs/
+│   ├── EXPERIMENT_CONFIG.md   # Shared settings used by every experiment
+│   └── CONTRIBUTIONS.md       # Who did what, and when
+├── requirements.txt
+└── README.md
+```
+
+---
 
 ## How to run
 
-```
+### Requirements
+
+- Python 3.10 or newer
+- About 1 GB of free disk space for CIFAR-10
+- A GPU is recommended but not required. The notebooks automatically use CUDA (NVIDIA), MPS (Apple Silicon) or CPU, whichever is available.
+
+### Installation
+
+```bash
+git clone https://github.com/raaaaavi/PUSL3123-AI-ML.git
+cd PUSL3123-AI-ML
+
 python3 -m venv .venv
-source .venv/bin/activate
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+```
+
+### Running a notebook
+
+```bash
 jupyter notebook
 ```
 
-CIFAR-10 downloads automatically into `data/` the first time you run a notebook.
-Don't push the `data/` folder or model files (.pt), they are in .gitignore.
+Open any exercise folder and run the notebook from top to bottom (**Kernel → Restart & Run All**). CIFAR-10 is downloaded automatically to `data/` on the first run.
+
+**Google Colab:** upload the notebook, set **Runtime → Change runtime type → GPU**, and run all cells. No other setup is needed.
+
+Don't push the `data/` folder or model files (`.pt`) – they are listed in `.gitignore`.
+
+---
+
+## Experimental protocol
+
+To make the comparisons between models fair, every experiment follows the same rules. The full settings are in [`docs/EXPERIMENT_CONFIG.md`](docs/EXPERIMENT_CONFIG.md).
+
+| Setting | Value |
+|---|---|
+| Training set | 45,000 images (from the official 50,000 training images) |
+| Validation set | 5,000 images, stratified, fixed seed – used for model selection and loss curves |
+| Test set | Official 10,000 images – **used only for final evaluation, never for training or tuning** |
+| Pre-processing | Conversion to tensor, normalisation with CIFAR-10 channel mean and std |
+| Optimiser | TBD |
+| Learning rate | TBD |
+| Batch size | TBD |
+| Epochs | TBD |
+| Loss function | Cross-entropy |
+| Random seeds | TBD (results reported as mean ± standard deviation) |
+
+**Controlled experiments:** in Ex3 and Ex4 only one factor is changed at a time, compared against the unchanged Ex2 baseline.
+
+---
+
+## Exercises
+
+### Ex1 – Multi-Layer Perceptron
+A fully connected network with three trainable layers. Images are flattened into vectors before being passed to the network. We report training, validation and test performance, together with training and validation loss curves.
+
+### Ex2 – Convolutional Neural Network
+A CNN with three trainable layers, trained with the same data partitions and settings as Ex1. We compare the MLP and CNN on accuracy, loss and number of parameters, and discuss how convolution helps the network learn image features.
+
+### Ex3 – Regularisation and generalisation
+Using the Ex2 CNN as the baseline, we test two techniques independently:
+- **Dropout** added to the CNN
+- **Data augmentation** applied to the training images
+
+For each one we compare training accuracy, test accuracy and the gap between them.
+
+### Ex4 – Width and depth
+- **Width:** three versions with an increasing number of kernels per layer
+- **Depth:** three versions with an increasing number of layers
+
+For all six variations we record validation accuracy, training loss, number of trainable parameters and training time.
+
+---
 
 ## What we submit
 
-1. Report - PDF, 3000 words, all 4 exercises in order + individual contributions at the start
-2. ZIP with the 4 notebooks + requirements.txt + this README
-3. Signed AI declaration as an appendix
+1. **Experimental report** – PDF, 3,000 words, covering all four exercises in order, with the Individual Contributions section at the start, a conclusion and references
+2. **Source code** – ZIP containing the four exercise notebooks, `requirements.txt` and this README
+3. **Signed Generative AI Declaration** – attached as an appendix to the report
+
+Deadline: **7 December 2026, 16:00**, via the DLE.
+
+---
 
 ## Notes for the group
 
 - Don't use the test set for tuning. Only for final results.
 - Use the same settings from `docs/EXPERIMENT_CONFIG.md` for every experiment.
-- Only edit your own notebook to avoid merge conflicts. Pull before you start, push after.
-- Don't delete code that didn't work, just comment it.
-- Run all cells from the start before submitting.
+- Only work inside your own exercise folder. Pull before you start, push when you finish.
+- Ex3 and Ex4 use the same baseline CNN from Ex2 – copy it exactly.
+- Commit from your own GitHub account with clear messages (e.g. `Ex3: add dropout experiment`).
+- Add a line to `docs/CONTRIBUTIONS.md` every time you finish something.
+- Don't delete code that didn't work – comment it and keep it.
+- Run every notebook from the start (**Restart & Run All**) before submitting.
