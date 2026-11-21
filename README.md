@@ -48,7 +48,7 @@ PUSL3123-assignment1/
 
 ### Requirements
 
-- Python 3.10 or newer
+- Python 3.14 (tested with Python 3.14.0)
 - About 1 GB of free disk space for CIFAR-10
 - A GPU is recommended but not required. The notebooks automatically use CUDA (NVIDIA), MPS (Apple Silicon) or CPU, whichever is available.
 
