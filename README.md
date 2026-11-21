@@ -36,8 +36,8 @@ PUSL3123-assignment1/
 │   ├── results/
 │   └── figures/
 ├── docs/
-│   ├── EXPERIMENT_CONFIG.md   # Shared settings used by every experiment
-│   └── CONTRIBUTIONS.md       # Who did what, and when
+│   ├── EXPERIMENT_CONFIG.md  
+│   └── CONTRIBUTIONS.md       
 ├── requirements.txt
 └── README.md
 ```
@@ -127,7 +127,7 @@ For all six variations we record validation accuracy, training loss, number of t
 2. **Source code** – ZIP containing the four exercise notebooks, `requirements.txt` and this README
 3. **Signed Generative AI Declaration** – attached as an appendix to the report
 
-Deadline: **7 December 2026, 16:00**, via the DLE.
+
 
 ---
 
