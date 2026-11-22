@@ -7,3 +7,4 @@ Add a line when you finish something. We need this for the Individual Contributi
 | 21/11/2026 | Ravindu | Repo setup, folder structure, experiment config, pinned requirements |
 | 22/11/2026 | Ravindu | Shared common.py (data split, training loop, evaluation, plots) |
 | 22/11/2026 | Ravindu | Ex1: MLP model, full run (3 seeds x 30 epochs), results and figures |
+| 22/11/2026 | Chamoth | Ex2: notebook setup, CNN architecture (2 conv + 1 linear), quick test run |
