@@ -44,6 +44,19 @@ PUSL3123-assignment1/
 ```
 
 ---
+### Troubleshooting
+
+**`CERTIFICATE_VERIFY_FAILED` when downloading CIFAR-10 (macOS)**
+Python from python.org does not use the macOS certificates by default. Run this once in the terminal (change 3.14 to your Python version), then restart the kernel:
+
+    open "/Applications/Python 3.14/Install Certificates.command"
+
+If the download still fails, download "CIFAR-10 python version" from https://www.cs.toronto.edu/~kriz/cifar.html and put `cifar-10-python.tar.gz` (not extracted) in the `data/` folder in the repo root.
+
+**`ModuleNotFoundError: No module named 'common'`**
+Open and run the notebook from inside its own folder (e.g. `Ex1_MLP/`). The notebooks load `common.py` from the folder above.
+
+---
 
 ## How to run
 
@@ -126,7 +139,7 @@ For all six variations we record validation accuracy, training loss, number of t
 
 1. **Experimental report** – PDF, 3,000 words, covering all four exercises in order, with the Individual Contributions section at the start, a conclusion and references
 2. **Source code** – ZIP containing the four exercise notebooks, `requirements.txt` and this README
-3. **Signed Generative AI Declaration** – attached as an appendix to the report
+
 
 
 
