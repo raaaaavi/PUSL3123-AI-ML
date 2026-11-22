@@ -100,13 +100,13 @@ To make the comparisons between models fair, every experiment follows the same r
 | Training set | 45,000 images (from the official 50,000 training images) |
 | Validation set | 5,000 images, stratified, fixed seed – used for model selection and loss curves |
 | Test set | Official 10,000 images – **used only for final evaluation, never for training or tuning** |
-| Pre-processing | Conversion to tensor, normalisation with CIFAR-10 channel mean and std |
-| Optimiser | TBD |
-| Learning rate | TBD |
-| Batch size | TBD |
-| Epochs | TBD |
+| Pre-processing | Conversion to tensor, then per-channel normalisation with the mean and std of the 45,000 training images |
+| Optimiser | Adam |
+| Learning rate | 0.001 |
+| Batch size | 128 |
+| Epochs | 30 (no early stopping) |
 | Loss function | Cross-entropy |
-| Random seeds | TBD (results reported as mean ± standard deviation) |
+| Random seeds | 0, 1, 2 (results reported as mean ± standard deviation) |
 
 **Controlled experiments:** in Ex3 and Ex4 only one factor is changed at a time, compared against the unchanged Ex2 baseline.
 
@@ -138,7 +138,7 @@ For all six variations we record validation accuracy, training loss, number of t
 ## What we submit
 
 1. **Experimental report** – PDF, 3,000 words, covering all four exercises in order, with the Individual Contributions section at the start, a conclusion and references
-2. **Source code** – ZIP containing the four exercise notebooks, `requirements.txt` and this README
+2. **Source code** – ZIP containing the four exercise notebooks, `common.py`, `requirements.txt`, the `docs/` folder and this README
 
 
 

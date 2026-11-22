@@ -10,7 +10,7 @@
 | Split method | Stratified (500 images per class in validation) |
 | Split seed | 42 - the same split for every exercise |
 | Test set | Official 10,000 images - only for final evaluation, never for training, tuning or choosing a model |
-| Normalisation | mean = (0.4914, 0.4822, 0.4465), std = (0.2470, 0.2435, 0.2616) |
+| Normalisation | Per-channel mean and std computed from the 45,000 training images only (in `common.py`) |
 | Data augmentation | None, except in the Ex3 augmentation experiment - and then only on the training set, never on validation or test |
 
 ## 2. Training
@@ -41,7 +41,7 @@ Every run adds one row to the exercise's `results/` CSV file. Use these columns,
 | Exercise | Owner(s) | Must report |
 |---|---|---|
 | Ex1 - MLP | Ravindu | Train / val / test accuracy, train vs val loss plot, parameter count |
-| Ex2 - CNN | Chamoth | Same as Ex1 + comparison table MLP vs CNN (accuracy, loss, parameters) |
+| Ex2 - CNN | Ravindu, Chamoth | Same as Ex1 + comparison table MLP vs CNN (accuracy, loss, parameters) |
 | Ex3 - Regularisation | Poodithya (dropout), Ravindu (augmentation) | Train acc, test acc and the gap for baseline vs dropout vs augmentation |
 | Ex4 - Width & depth | Divya (width), Chamoth (depth) | Val acc, train loss, parameters and training time for all 6 variations |
 
