@@ -1,0 +1,5 @@
+,params,params,train_acc,train_acc,val_acc,val_acc,test_acc,test_acc,gap,gap,train_loss,train_loss,val_loss,val_loss,train_time_s,train_time_s
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+variant,,,,,,,,,,,,,,,,
+MLP,1707274.0,0.0,92.53,0.75,51.84,0.36,51.48,0.19,41.05,0.58,0.22,0.03,3.29,0.06,182.63,4.52
+CNN,60362.0,0.0,95.28,0.84,69.33,0.13,69.02,0.51,26.26,1.23,0.15,0.02,1.51,0.01,307.17,0.93

@@ -1,0 +1,4 @@
+exercise,experiment,variant,seed,epochs,train_loss,val_loss,train_acc,val_acc,test_acc,params,train_time_s,notes
+2,cnn,CNN,0,30,0.16530896464983622,1.49904567527771,94.35555555555555,69.4,69.51,60362,307.8,"mps, best val acc 71.68% at epoch 10"
+2,cnn,CNN,1,30,0.142613562379943,1.5135487161636352,95.49555555555555,69.42,68.5,60362,306.1,"mps, best val acc 72.40% at epoch 14"
+2,cnn,CNN,2,30,0.13296525576114654,1.5212247859954835,95.99111111111111,69.18,69.05,60362,307.6,"mps, best val acc 71.40% at epoch 12"
