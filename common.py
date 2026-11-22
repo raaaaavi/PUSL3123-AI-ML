@@ -41,7 +41,7 @@ def get_dataloaders(batch_size=128, train_transforms=None):
     train_idx, val_idx = train_test_split(np.arange(len(labels)), test_size=5000,
                                           stratify=labels, random_state=42)
 
-    
+    # mean and std of each colour channel, using only the 45,000 training images
     mean, std = [], []
     for c in range(3):
         channel = full_train.data[train_idx, :, :, c] / 255.0
@@ -158,7 +158,7 @@ def run_experiment(build_model, loaders, device, exercise, experiment, variant,
         model = build_model().to(device)
         hist = train_model(model, train_loader, val_loader, device, epochs, lr)
 
-        # final train accuracy on images without augmentation 
+        # final train accuracy on images without augmentation
         # so it can be compared fairly with the test accuracy
         train_loss, train_acc = evaluate(model, train_eval_loader, loss_fn, device)
         test_loss, test_acc = evaluate(model, test_loader, loss_fn, device)

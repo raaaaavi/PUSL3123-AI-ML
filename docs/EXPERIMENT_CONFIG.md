@@ -23,7 +23,7 @@
 | Epochs | 30 (fixed - no early stopping, so every model trains for the same time) |
 | Loss function | CrossEntropyLoss |
 | Seeds | 0, 1, 2 - every experiment runs 3 times; report mean ± std |
-| Device | Auto-select: CUDA, then MPS, then CPU. Ex4 can run on Colab GPU |
+| Device | Auto-select: CUDA, then MPS, then CPU. Ex4 can run on a Colab GPU (upload the whole repo folder, not only the notebook) |
 
 ## 3. What to record for every run
 
@@ -49,10 +49,10 @@ Ex2 baseline CNN: Ex3 and Ex4 must use the exact same baseline CNN as Ex2. Chamo
 
 ## 5. Graphs and tables
 
-- Use matplotlib with the same figure size: `(8, 5)`
-- Every graph has a title, axis labels with units, and a legend
+- Use matplotlib. Line plots use figure size `(8, 5)`; bigger plots (confusion matrix, side-by-side comparisons) can be larger
+- Every graph has a title, axis labels with units, and a legend when there is more than one line
 - Save as PNG at 300 dpi in the exercise's `figures/` folder
-- File names: `ex<number>_<what>.png` - e.g. `ex1_loss_curve.png`, `ex3_gap_comparison.png`
+- File names: `ex<number>_<what>.png` - e.g. `ex1_loss_curves.png`, `ex3_gap_comparison.png`
 - Show accuracy to 2 decimal places, written as mean ± std (e.g. 54.32 ± 0.41)
 
 ## 6. Rules
