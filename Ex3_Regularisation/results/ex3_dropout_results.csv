@@ -1,0 +1,4 @@
+exercise,experiment,variant,seed,epochs,train_loss,val_loss,train_acc,val_acc,test_acc,params,train_time_s,notes
+3,dropout,Dropout p=0.5,0,30,0.44178024071057637,0.7033168254852294,85.74,75.74,75.52,60362,302.8,"mps, best val acc 75.74% at epoch 30"
+3,dropout,Dropout p=0.5,1,30,0.42696425228118895,0.7084615630149841,86.2688888888889,75.24,75.69,60362,294.8,"mps, best val acc 76.04% at epoch 26"
+3,dropout,Dropout p=0.5,2,30,0.4237456709120009,0.6912261920928955,86.16222222222223,76.34,75.55,60362,295.9,"mps, best val acc 76.84% at epoch 26"
