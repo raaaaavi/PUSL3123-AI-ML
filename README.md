@@ -64,6 +64,7 @@ Open the notebook inside its exercise folder and run it from top to bottom (Kern
 Things to know:
 - The notebooks import `common.py` from the folder above, so keep the folder structure as it is.
 - Ex2 compares the CNN with the MLP using the Ex1 results in `Ex1_MLP/results/`. These files are included, but if you re-run Ex1, run it before Ex2.
+- Ex3 uses the Ex2 results in `Ex2_CNN/results/` as its baseline, so if you re-run Ex2, run it before Ex3.
 - The `data/` folder and model files (`.pt`) are in `.gitignore`, so they are not in the repo.
 
 ## Troubleshooting
