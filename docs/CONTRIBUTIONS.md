@@ -9,3 +9,4 @@ Add a line when you finish something. We need this for the Individual Contributi
 | 22/11/2026 | Ravindu | Ex1: MLP model, full run (3 seeds x 30 epochs), results and figures |
 | 22/11/2026 | Chamoth | Ex2: notebook setup, CNN architecture (2 conv + 1 linear), quick test run |
 | 22/11/2026 | Ravindu | Ex2: full run (3 seeds x 30 epochs), results, MLP vs CNN comparison, feature maps |
+| 23/11/2026 | Poodithya | Ex3: notebook setup, baseline from Ex2, dropout model and dropout rate choice on validation, quick test run |
