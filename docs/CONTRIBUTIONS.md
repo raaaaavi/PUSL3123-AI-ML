@@ -11,3 +11,4 @@ Add a line when you finish something. We need this for the Individual Contributi
 | 22/11/2026 | Ravindu | Ex2: full run (3 seeds x 30 epochs), results, MLP vs CNN comparison, feature maps |
 | 23/11/2026 | Poodithya | Ex3: notebook setup, baseline from Ex2, dropout model and dropout rate choice on validation, quick test run |
 | 23/11/2026 | Ravindu | Ex3: data augmentation (random crop + horizontal flip), augmentation example figure, quick test run |
+| 23/11/2026 | Poodithya | Ex3: combined dropout + augmentation run, comparison table, train/test gap graph, validation curves, notes |
