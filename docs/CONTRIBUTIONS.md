@@ -16,3 +16,4 @@ Add a line when you finish something. We need this for the Individual Contributi
 | 23/11/2026 | Divya | Ex4: notebook setup, CNNVariant model (width and depth from a list of kernels), width experiment, quick test run |
 | 25/11/2026 | Chamoth | Ex4: depth experiment (1, 2 and 3 conv layers), quick test run |
 | 25/11/2026 | Divya | Ex4: comparison table of all six variations, accuracy vs width and depth graph, quick test run |
+| 25/11/2026 | Chamoth | Ex4: loss curves, model size vs training time and overfitting graph, notes, quick test run |
