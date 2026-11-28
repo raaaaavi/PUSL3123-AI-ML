@@ -1,3 +1,4 @@
+# shared code for all four exercises: data split, training loop, evaluation and plots
 import random
 import time
 

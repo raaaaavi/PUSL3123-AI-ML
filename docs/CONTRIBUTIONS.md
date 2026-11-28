@@ -18,3 +18,4 @@ Add a line when you finish something. We need this for the Individual Contributi
 | 25/11/2026 | Divya | Ex4: comparison table of all six variations, accuracy vs width and depth graph, quick test run |
 | 25/11/2026 | Chamoth | Ex4: loss curves, model size vs training time and overfitting graph, notes, quick test run |
 | 26/11/2026 | Divya | Ex4: full run (3 seeds x 30 epochs), results and figures |
+| 28/11/2026 | Ravindu | Final check against the brief: new README with run times, comments in common.py |
